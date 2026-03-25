@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorálási szempontok - Egyetemi mentorálás</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f0f2f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 40px 20px;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .info-box {
+            background: #e8f0fe;
+            border-left: 4px solid #2a5298;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+        }
+
+        .info-box h3 {
+            color: #1e3c72;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: #2a5298;
+            color: white;
+            padding: 14px 12px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e4e8;
+            vertical-align: top;
+        }
+
+        tr:hover {
+            background: #f8f9fc;
+        }
+
+        .category {
+            background: #f8f9fc;
+            font-weight: 600;
+            color: #1e3c72;
+        }
+
+        .checklist {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .checklist li {
+            padding: 6px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .checklist li:before {
+            content: "✓";
+            color: #2a5298;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .priority-high {
+            background: #fee;
+            color: #c00;
+            font-weight: 600;
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .priority-medium {
+            background: #ffe6cc;
+            color: #e67e22;
+            font-weight: 600;
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .footer {
+            background: #f8f9fc;
+            padding: 20px 30px;
+            text-align: center;
+            border-top: 1px solid #e0e4e8;
+            color: #666;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+                overflow-x: auto;
+            }
+            
+            table {
+                font-size: 14px;
+                min-width: 500px;
+            }
+            
+            th, td {
+                padding: 10px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Egyetemi Tutorálási Szempontrendszer</h1>
+            <p>Friss egyetemisták hatékony támogatása - Mit kell figyelni és fejleszteni?</p>
+        </div>
+        
+        <div class="content">
+            <div class="info-box">
+                <h3>🎯 A tutorálás célja</h3>
+                <p>A friss egyetemisták gyors beilleszkedésének segítése, tanulmányi nehézségek leküzdése, és a sikeres egyetemi élet megalapozása. Az alábbi szempontrendszer segít áttekinteni, mely területeken van szükség támogatásra.</p>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 20%">Terület</th>
+                        <th style="width: 45%">Mit kell fejleszteni / ellenőrizni?</th>
+                        <th style="width: 20%">Gyakori problémák</th>
+                        <th style="width: 15%">Prioritás</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="category"><strong>📖 Tanulmányi alapok</strong></td>
+                        <td>
+                            <ul class="checklist">
+                                <li>Jegyzetelési technikák elsajátítása</li>
+                                <li>Időbeosztás, tanulási ritmus kialakítása</li>
+                                <li>Vizsgákra való felkészülés módszertana</li>
+                                <li>Szakirodalom használata, források keresése</li>
+                                <li>Leadott feladatok határidőre történő elkészítése</li>
+                            </ul>
+                        </td>
+                        <td>Káosz a tanulásban, utolsó pillanatos felkészülés, hiányos jegyzetek</td>
+                        <td><span class="priority-high">MAGAS</span></td>
+                    </tr>
+                    <tr>
+                        <td class="category"><strong>💻 Digitális kompetenciák</strong></td>
+                        <td>
+                            <ul class="checklist">
+                                <li>Egyetemi rendszerek használata (Neptun, Canvas, Moodle)</li>
+                                <li>Email kommunikáció szabályai</li>
+                                <li>Online órákra való csatlakozás, eszközhasználat</li>
+                                <li>Alapvető irodai szoftverek (Word, Excel, PowerPoint)</li>
+                                <li>Felhő alapú tárolók használata (Google Drive, OneDrive)</li>
+                            </ul>
+                        </td>
+                        <td>Nem ismeri a rendszereket, eltéved a digitális térben, nem kezeli a fájlokat</td>
+                        <td><span class="priority-high">MAGAS</span></td>
+                    </tr>
+                    <tr>
+                        <td class="category"><strong>👥 Kommunikáció & közösség</strong></td>
+                        <td>
+                            <ul class="checklist">
+                                <li>Oktatókkal való kapcsolattartás módja (fogadóóra, email)</li>
+                                <li>Csoportmunkában való hatékony részvétel</li>
+                                <li>Kérdések feltevése, segítségkérés bátorsága</li>
+                                <li>Közösségi programokon való részvétel</li>
+                                <li>Gólyatársakkal való kapcsolatépítés</li>
+                            </ul>
+                        </td>
+                        <td>Félénkség, nem mer segítséget kérni, kimarad a közösségi életből</td>
+                        <td><span class="priority-medium">KÖZEPES</span></td>
+                    </tr>
+                    <tr>
+                        <td class="category"><strong>⏰ Önszervezés & motiváció</strong></td>
+                        <td>
+                            <ul class="checklist">
+                                <li>Heti/havi tanulási terv készítése</li>
+                                <li>Határidők nyomon követése</li>
+                                <li>Motiváció fenntartása nehéz időszakokban</li>
+                                <li>Stresszkezelés, vizsgaidőszak menedzselése</li>
+                                <li>Alvás, pihenés, egyensúly megtalálása</li>
+                            </ul>
+                        </td>
+                        <td>Kiégés, halogatás, túlterheltség, kialvatlanság</td>
+                        <td><span class="priority-high">MAGAS</span></td>
+                    </tr>
+                    <tr>
+                        <td class="category"><strong>📝 Szakmai tárgyak</strong></td>
+                        <td>
+                            <ul class="checklist">
+                                <li>Alapozó tárgyak megértése (matek, programozás, közgáz stb.)</li>
+                                <li>Gyakorlati feladatok önálló megoldása</li>
+                                <li>Előadások anyagának feldolgozása</li>
+                                <li>Konzultációk, gyakorlatok látogatása</li>
+                                <li>Pótlási lehetőségek ismerete</li>
+                            </ul>
+                        </td>
+                        <td>Lemarad a nehéz tárgyakban, nem érti az összefüggéseket</td>
+                        <td><span class="priority-high">MAGAS</span></td>
+                    </tr>
+                    <tr>
+                        <td class="category"><strong>🏛️ Egyetemi élet ismerete</strong></td>
+                        <td>
+                            <ul class="checklist">
+                                <li>TVSZ (Tanulmányi és Vizsgaszabályzat) ismerete</li>
+                                <li>Kreditrendszer megértése</li>
+                                <li>Diákigazolvány, kedvezmények használata</li>
+                                <li>Szakkollégiumok, diákszervezetek lehetőségei</li>
+                                <li>Ösztöndíjak, támogatások elérhetősége</li>
+                            </ul>
+                        </td>
+                        <td>Nem ismeri a jogait/lehetőségeit, lemarad fontos információkról</td>
+                        <td><span class="priority-medium">KÖZEPES</span></td>
+                    </tr>
+                    <tr>
+                        <td class="category"><strong>🎓 Karrier & jövőkép</strong></td>
+                        <td>
+                            <ul class="checklist">
+                                <li>Szakmai gyakorlatok keresése</li>
+                                <li>CV és motivációs levél alapjai</li>
+                                <li>Szakmai rendezvényeken való részvétel</li>
+                                <li>Mentorálási lehetőségek felkutatása</li>
+                                <li>Szakirányok, specializációk megismerése</li>
+                            </ul>
+                        </td>
+                        <td>Nem látja a tágabb perspektívát, csak a tárgyakra koncentrál</td>
+                        <td><span class="priority-medium">KÖZEPES</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="info-box" style="background: #e8f5e9; border-left-color: #4caf50; margin-top: 20px;">
+                <h3>📋 Hogyan használd ezt a táblázatot?</h3>
+                <p><strong>1. Feltérképezés:</strong> Beszélgess a mentoráltaddal, és jelöld be, mely területeken érzi magát bizonytalannak.<br>
+                <strong>2. Prioritás:</strong> Először a "magas" prioritású területekkel foglalkozzatok.<br>
+                <strong>3. Rendszeresség:</strong> Hetente 10-15 percben ellenőrizzétek a fejlődést.<br>
+                <strong>4. Dokumentálás:</strong> Vezess naplót a közös munkáról és az elért eredményekről.<br>
+                <strong>5. Pozitív megerősítés:</strong> Mindig emeld ki, mi az, ami már jól megy!</p>
+            </div>
+
+            <div class="info-box" style="background: #fff3e0; border-left-color: #ff9800;">
+                <h3>💡 Tippek a tutoroknak</h3>
+                <ul class="checklist" style="margin-top: 8px;">
+                    <li>Az első hetekben fókuszálj a beilleszkedésre és az egyetemi rendszerek megismertetésére</li>
+                    <li>Tanítsd meg a mentoráltadat, hogyan kérdezzen hatékonyan (konkrét, előkészített kérdések)</li>
+                    <li>Mutass példát a rendszerességre - legyen fix heti találkozótok</li>
+                    <li>Ne adj kész megoldásokat, inkább iránymutatást adj a problémákhoz</li>
+                    <li>Oszd meg a saját egyetemi tapasztalataidat, hibáidat is - ez segít oldani a feszültséget</li>
+                    <li>Teremts kapcsolatot a mentorált és más hallgatók között (tanulócsoportok, közös programok)</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>📌 Mentorálási segédlet - Friss egyetemisták támogatásához | Töltsd ki rendszeresen a mentoráltaddal közösen</p>
+            <p style="margin-top: 8px; font-size: 12px;">Egy jó tutor nem csak a tanulásban segít, hanem biztonságos hátteret ad az egyetemi évek kezdetéhez.</p>
+        </div>
+    </div>
+</body>
+</html>
